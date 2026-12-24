@@ -1,20 +1,20 @@
 <?php
 /*
-plugin_name: Djebel llms.txt
-plugin_uri: https://djebel.com/plugins/djebel-llms
-description: Serve a plain text guide at /llms.txt from one of the site's pages, with sections supplied by site plugins.
-version: 1.0.0
-load_priority: 20
-tags: llms, ai, documentation
-stable_version: 1.0.0
-min_php_ver: 7.4
-min_dj_app_ver: 1.0.0
-tested_with_dj_app_ver: 1.0.0
-author_name: Svetoslav Marinov (Slavi)
-company_name: Orbisius
-author_uri: https://orbisius.com
-text_domain: djebel-plugin-llms
-license: gpl2
+dj_plugin_name: Djebel llms.txt
+dj_plugin_uri: https://djebel.com/plugins/djebel-llms
+dj_description: Serve a plain text guide at /llms.txt from one of the site's pages, with sections supplied by site plugins.
+dj_version: 1.0.0
+dj_load_priority: 20
+dj_tags: llms, ai, documentation
+dj_stable_version: 1.0.0
+dj_min_php_ver: 7.4
+dj_min_dj_app_ver: 1.0.0
+dj_tested_with_dj_app_ver: 1.0.0
+dj_author_name: Svetoslav Marinov (Slavi)
+dj_company_name: Orbisius
+dj_author_uri: https://orbisius.com
+dj_text_domain: djebel-plugin-llms
+dj_license: gpl2
 */
 
 $obj = Djebel_Plugin_Llms::getInstance();
